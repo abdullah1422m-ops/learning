@@ -1,6 +1,6 @@
 const services = ["AC repair", "maintenance", "lighting repair", "plumbing repair", "electrical repair"];
 console.log(services[1]);
 console.log(services.length);
-for (let i = 0; services.length; i++) {
+for (let i = 0; i < services.length; i++) {
   console.log(i + 1, services[i]);
 }
