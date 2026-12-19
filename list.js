@@ -4,3 +4,12 @@ console.log(services.length);
 for (let i = 0; i < services.length; i++) {
   console.log(i + 1, services[i]);
 }
+function countLongName(services) {
+  let count = 0;
+  for (let i = 0; i < services.length; i++) {
+    if (services[i].length > 12) {
+      count++;
+    }
+  }
+  return count;
+}
