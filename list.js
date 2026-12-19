@@ -13,3 +13,4 @@ function countLongName(services) {
   }
   return count;
 }
+console.log(countLongName(services));
